@@ -2,7 +2,7 @@
 
 ## 每日菜谱 Daily Recipes
 
-逐日记录，同步于 [daily-recipes](https://github.com/jyummy/daily-recipes) 仓库。
+逐日记录。
 
 ---
 
